@@ -1,0 +1,22 @@
+{
+  "name": "done",
+  "version": "0.1.0",
+  "description": "Session wrap-up skills for Claude Code: /done (a completeness checklist) and /getitdone (auto-resolves the obvious, surfaces the rest).",
+  "author": {
+    "name": "fnrhombus"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/fnclaude/done",
+  "skills": [
+    {
+      "name": "done",
+      "description": "Completeness check that surfaces everything not yet finished or landed, regardless of which session created it. Confirms work is committed, pushed, PRs merged, CI green, orphans cleared, and system state in parity. Trigger when the user asks any variant of \"are we done?\", \"is it finished?\", \"all wrapped up?\", \"anything left?\", \"ready to stop?\", \"good to go?\", \"can I close this?\", \"all set?\", \"loose ends?\" — or otherwise signals they're checking whether the session can end.",
+      "path": ".claude/skills/done/SKILL.md"
+    },
+    {
+      "name": "getitdone",
+      "description": "Like /done, but resolves every obvious item itself and only reports what's left. Use when the user says \"just finish it\", \"wrap it up\", \"tie up loose ends and tell me what's stuck\", \"do the obvious cleanup and report what's blocking\", or any variant where they want the cleanup *done* rather than itemized. If they're asking for a checkpoint to review themselves, use /done instead.",
+      "path": ".claude/skills/getitdone/SKILL.md"
+    }
+  ]
+}
